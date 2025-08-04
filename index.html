@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brian Omondi Otieno | PLP Hackathon Submission</title>
+    <style>
+        /* Minimal CSS Variables */
+        :root {
+            --primary: #2c3e50;
+            --secondary: #2980b9;
+            --light: #f8f9fa;
+            --text: #333;
+        }
+        
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light);
+        }
+        
+        /* Typography */
+        h1, h2, h3 {
+            color: var(--primary);
+        }
+        
+        h1 { font-size: 2.2rem; }
+        h2 { 
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        /* Layout */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        
+        section {
+            padding: 2rem 0;
+        }
+        
+        /* Header */
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* Navigation */
+        nav {
+            background: var(--secondary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav li {
+            margin: 0 1rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem 0.5rem;
+            display: block;
+            font-weight: 500;
+        }
+        
+        /* Sections */
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        /* Skills */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+        
+        .skill-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        /* Timeline Items */
+        .timeline-item {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .date {
+            color: #666;
+            font-style: italic;
+            margin: 0.3rem 0;
+        }
+        
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+        
+        @media (min-width: 600px) {
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .project-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        /* Contact Form */
+        .contact-form {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.3rem;
+            font-weight: 500;
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        textarea {
+            min-height: 120px;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 1rem;
+            border: none;
+            cursor: pointer;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Brian Omondi Otieno</h1>
+            <p class="tagline">Finance Professional | Emerging Developer</p>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>Detail-oriented finance professional with a Bachelor's degree in Commerce (Accounting) from the University of Nairobi. Currently expanding my technical skills through PLP Academy's web development program to bridge finance and technology.</p>
+                <p>My unique combination of financial expertise and growing programming knowledge allows me to approach problems with both analytical and technical perspectives.</p>
+                <a href="image\Brian_Omondi_Otieno__CV.pdf" class="btn" download>Download CV</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>Financial Accounting</h3>
+                    <p>Bookkeeping, reporting, analysis</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Microsoft Excel</h3>
+                    <p>Advanced formulas, pivot tables</p>
+                </div>
+                <div class="skill-card">
+                    <h3>QuickBooks</h3>
+                    <p>Accounting software</p>
+                </div>
+                <div class="skill-card">
+                    <h3>HTML/CSS</h3>
+                    <p>Web development</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Financial Analysis</h3>
+                    <p>Data-driven insights</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Team Leadership</h3>
+                    <p>University handball captain</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Education Section -->
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="timeline-item">
+                <h3>Bachelor of Commerce (Accounting)</h3>
+                <p class="date">2020 - 2024 (Expected)</p>
+                <p>University of Nairobi</p>
+                <p>Key courses: Financial Accounting, Taxation, Financial Management</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Web Development Program</h3>
+                <p class="date">July 2025 - Present</p>
+                <p>PLP Academy</p>
+                <p>HTML, CSS, JavaScript fundamentals</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Sales Analysis Dashboard</h3>
+                    <p>Developed Excel dashboard for Zazella Express Kenya to track sales performance using pivot tables and advanced formulas.</p>
+                    <p><strong>Technologies:</strong> Microsoft Excel</p>
+                </div>
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>Built this responsive portfolio website from scratch using HTML and CSS for the PLP Hackathon challenge.</p>
+                    <p><strong>Technologies:</strong> HTML5, CSS3</p>
+                </div>
+                <div class="project-card">
+                    <h3>Handball Training Program</h3>
+                    <p>Designed comprehensive training regimen for Kabete High School team, resulting in improved performance metrics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Email: briomondi116@gmail.com | Phone: +254 757 771 748</p>
+            <p>&copy; 2025 Brian Omondi Otieno. PLP Hackathon Submission.</p>
+        </div>
+    </footer>
+</body>
+</html>
